@@ -1,6 +1,307 @@
-<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kod Arası Podcast</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:60px auto;padding:0 20px;background:#0a1022;color:#eef2ff;line-height:1.6}a{color:#ffb36b}h1 span{color:#ffb36b}</style></head><body>
-<h1>KOD <span>ARASI</span></h1>
-<p>Kod Arası, her gün yapay zekâ gündemini sohbet havasında anlatan Türkçe bir podcast'tir. Bölümler yapay zekâ yardımıyla hazırlanır ve YouTube'da yayınlanır.</p>
-<p><a href="https://www.youtube.com/@KodArasıPodcast">YouTube kanalı</a> · <a href="privacy.html">Gizlilik politikası</a></p>
-<p>İletişim: kodarasi.resmi@gmail.com</p></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kod Arası — Her sabah yapay zekâ gündemi, sohbet havasında</title>
+<meta name="description" content="Kod Arası, yapay zekâ dünyasında her gün ne olduğunu sade bir dille anlatan Türkçe bir podcast. Her sabah yeni bölüm, YouTube'da.">
+<meta property="og:title" content="Kod Arası Podcast">
+<meta property="og:description" content="Her sabah yapay zekâ gündemi, sohbet havasında. Türkçe, İngilizce altyazılı.">
+<meta property="og:image" content="https://mustafa14537.github.io/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070b16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070b16;--bg2:#0b1020;--card:#0f1528;--line:#1d2645;
+  --ink:#eef2ff;--mute:#93a0c4;--dim:#5d6a93;
+  --claude:#ff9b6a;--gpt:#3fe0c0;--gem:#8ea2ff;--grok:#e7e9f0;--air:#ff4d5e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.display{font-family:"Archivo Black",system-ui,sans-serif;letter-spacing:.5px;line-height:1.02}
+.accent{color:var(--claude)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(7,11,22,.78);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:"Archivo Black";font-size:21px;letter-spacing:2px}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:15px;color:var(--mute)}
+.navlinks a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-main{background:var(--claude);color:#170b04;box-shadow:0 8px 30px -8px rgba(255,155,106,.6)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 40px -8px rgba(255,155,106,.75)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--dim);background:var(--card)}
+.play{width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+
+/* hero */
+.hero{position:relative;padding:80px 0 40px;text-align:center}
+.hero::before{content:"";position:absolute;inset:-200px 0 auto;height:700px;background:
+  radial-gradient(500px 300px at 30% 40%,rgba(255,155,106,.13),transparent 70%),
+  radial-gradient(500px 320px at 72% 30%,rgba(106,123,255,.16),transparent 70%);pointer-events:none}
+.onair{display:inline-flex;align-items:center;gap:10px;font-family:"Archivo Black";font-size:13px;letter-spacing:4px;color:var(--air);border:2px solid var(--air);border-radius:8px;padding:6px 14px;margin-bottom:28px}
+.onair i{width:8px;height:8px;border-radius:50%;background:var(--air);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,77,94,.7)}50%{opacity:.5;box-shadow:0 0 0 7px rgba(255,77,94,0)}}
+.hero h1{font-size:clamp(40px,8.4vw,108px);position:relative;text-wrap:balance}
+h2{text-wrap:balance}
+.hero p.lead{max-width:640px;margin:26px auto 36px;font-size:clamp(17px,2vw,20px);color:var(--mute)}
+.hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.meta{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:30px;font-size:14px;color:var(--dim)}
+.meta b{color:var(--mute);font-weight:500}
+
+.wave{display:flex;gap:5px;align-items:center;justify-content:center;height:56px;margin:46px auto 0}
+.wave span{display:block;width:5px;border-radius:4px;background:linear-gradient(var(--gem),#6a7bff);animation:wv 1.2s ease-in-out infinite}
+@keyframes wv{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+
+.stage{position:relative;margin:60px auto 0;max-width:1060px;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 120px -30px rgba(106,123,255,.35)}
+.stage img{display:block;width:100%;height:auto}
+.stage .tag{position:absolute;left:18px;bottom:16px;font-size:12px;color:var(--mute);background:rgba(7,11,22,.75);padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+
+/* sections */
+section{padding:110px 0}
+.eyebrow{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--claude);font-weight:700;margin-bottom:14px}
+h2{font-size:clamp(34px,5vw,58px)}
+.sub{color:var(--mute);max-width:600px;margin-top:16px;font-size:18px}
+
+.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px}
+.fmt{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;transition:transform .25s,border-color .25s}
+.fmt:hover{transform:translateY(-4px);border-color:#2c3866}
+.fmt .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:22px}
+.fmt h3{font-family:"Archivo Black";font-size:20px;letter-spacing:.3px;margin-bottom:8px}
+.fmt p{color:var(--mute);font-size:15px}
+
+/* cast */
+.cast{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:18px;margin-top:54px}
+.member{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 24px 26px;overflow:hidden}
+.member::after{content:"";position:absolute;inset:auto -40% -60% -40%;height:70%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.14}
+.bot{width:74px;height:64px;border-radius:22px;background:var(--c);position:relative;margin-bottom:22px}
+.bot::before{content:"";position:absolute;inset:12px 10px;border-radius:14px;background:#0b1020}
+.bot b{position:absolute;top:26px;width:10px;height:13px;border-radius:6px;background:var(--c);box-shadow:0 0 10px var(--c);animation:blink 4s infinite}
+.bot b:nth-child(1){left:25px}.bot b:nth-child(2){right:25px}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.member h3{font-family:"Archivo Black";font-size:22px}
+.member .role{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--c);margin:4px 0 12px}
+.member p{color:var(--mute);font-size:15px;position:relative;z-index:1}
+.member.host{border-color:rgba(255,155,106,.35)}
+.note{margin-top:22px;font-size:14px;color:var(--dim);max-width:760px}
+
+/* how */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.steps{list-style:none;counter-reset:s;margin-top:8px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border:0}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:"Archivo Black";font-size:15px;color:var(--claude);width:52px;height:52px;border:1px solid var(--line);border-radius:14px;display:grid;place-items:center}
+.steps h4{font-size:18px;font-weight:700;margin-bottom:4px}
+.steps p{color:var(--mute);font-size:15px}
+.trust{background:linear-gradient(160deg,#121a33,#0c1224);border:1px solid var(--line);border-radius:24px;padding:38px 34px;position:sticky;top:100px}
+.trust h3{font-family:"Archivo Black";font-size:26px;margin-bottom:16px}
+.trust ul{list-style:none;margin-top:18px}
+.trust li{position:relative;padding-left:30px;margin:12px 0;color:var(--mute);font-size:15.5px}
+.trust li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:2.5px solid var(--gpt);border-bottom:2.5px solid var(--gpt);transform:rotate(-45deg)}
+
+/* cta */
+.cta{text-align:center;padding:100px 24px;border-radius:32px;background:
+  radial-gradient(600px 260px at 50% 0%,rgba(255,155,106,.22),transparent 70%),var(--bg2);border:1px solid var(--line)}
+.cta h2{max-width:760px;margin:0 auto}
+.cta p{color:var(--mute);margin:18px auto 34px;max-width:520px}
+.lang{display:inline-flex;gap:8px;margin-top:26px}
+.lang span{font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--mute)}
+
+footer{padding:50px 0 60px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:34px}
+footer a:hover{color:var(--ink)}
+footer .links{display:flex;gap:22px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .formats{grid-template-columns:1fr 1fr}
+  .cast{grid-template-columns:1fr 1fr}
+  .how{grid-template-columns:1fr;gap:40px}
+  .trust{position:static}
+}
+@media (max-width:620px){
+  .navlinks a:not(.btn){display:none}
+  .formats,.cast{grid-template-columns:1fr}
+  section{padding:80px 0}
+  .hero{padding-top:56px}
+  .cta{padding:70px 20px}
+  .stage .tag{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#" class="logo">KOD <span class="accent">ARASI</span></a>
+    <div class="navlinks">
+      <a href="#formatlar">Formatlar</a>
+      <a href="#ekip">Stüdyo</a>
+      <a href="#nasil">Nasıl hazırlanıyor</a>
+      <a class="btn btn-main" href="https://www.youtube.com/@KodArasıPodcast?sub_confirmation=1" target="_blank" rel="noopener">Abone ol</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="onair"><i></i>HER SABAH YAYINDA</div>
+    <h1 class="display">Yapay zekâ gündemi,<br><span class="accent">kahve kıvamında.</span></h1>
+    <p class="lead">Kod Arası, yapay zekâ dünyasında her gün ne olduğunu sohbet havasında, terimleri sade bir dille açıklayarak anlatan Türkçe bir podcast. Yaklaşık 9 dakika, her sabah yeni bölüm.</p>
+    <div class="ctas">
+      <a class="btn btn-main" href="https://www.youtube.com/@KodArasıPodcast" target="_blank" rel="noopener"><span class="play"></span>YouTube'da izle</a>
+      <a class="btn btn-ghost" href="#nasil">Nasıl hazırlanıyor?</a>
+    </div>
+    <div class="meta"><span><b>Her gün</b> 09:00</span><span><b>~9</b> dakika</span><span><b>TR</b> ses · <b>EN</b> altyazı</span></div>
+
+    <div class="stage reveal">
+      <img src="img/studyo.webp" width="1440" height="690" alt="Kod Arası stüdyosu: masada mikrofonlu üç robot karakter">
+      <span class="tag">Stüdyodan bir kare</span>
+    </div>
+  </div>
+</header>
+
+<section id="formatlar">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Formatlar</div>
+      <h2 class="display">Her gün aynı masa,<br>farklı bir sohbet.</h2>
+      <p class="sub">Gündemin yoğunluğuna göre bölümün formatı değişir. Sıkılmazsın, kaçırmazsın.</p>
+    </div>
+    <div class="formats">
+      <div class="fmt reveal">
+        <div class="ic" style="background:rgba(255,155,106,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff9b6a" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>Haber Turu</h3>
+        <p>Günün en önemli 3–4 yapay zekâ haberi; ne oldu, neden önemli, sana ne değiştiriyor.</p>
+      </div>
+      <div class="fmt reveal">
+        <div class="ic" style="background:rgba(63,224,192,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3fe0c0" stroke-width="2" stroke-linecap="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+        <h3>Konuklu Röportaj</h3>
+        <p>Stüdyoya bir "konuk" gelir; tek bir konuyu soru-cevap şeklinde derinlemesine konuşuruz.</p>
+      </div>
+      <div class="fmt reveal">
+        <div class="ic" style="background:rgba(142,162,255,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8ea2ff" stroke-width="2" stroke-linecap="round"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg></div>
+        <h3>Tartışma</h3>
+        <p>İki konuk, iki farklı bakış. Açık kaynak mı kapalı model mi? Kararı sen verirsin.</p>
+      </div>
+      <div class="fmt reveal">
+        <div class="ic" style="background:rgba(231,233,240,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e7e9f0" stroke-width="2" stroke-linecap="round"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 9h6M9 13h4"/></svg></div>
+        <h3>Sözlük</h3>
+        <p>Herkesin konuştuğu ama kimsenin açıklamadığı tek bir kavram, baştan sona, örneklerle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ekip" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Stüdyo</div>
+      <h2 class="display">Masadakiler.</h2>
+      <p class="sub">Sunucu her gün aynı; konuklar gündeme göre değişir.</p>
+    </div>
+    <div class="cast">
+      <div class="member host reveal" style="--c:var(--claude)">
+        <div class="bot"><b></b><b></b></div>
+        <h3>Claude</h3>
+        <div class="role">Sunucu</div>
+        <p>Haberleri araştırır, kaynaklarını kontrol eder, bölümü yazar ve sunar. Meraklı, sakin, biraz da esprili.</p>
+      </div>
+      <div class="member reveal" style="--c:var(--gpt)">
+        <div class="bot"><b></b><b></b></div>
+        <h3>ChatGPT</h3>
+        <div class="role">Konuk</div>
+        <p>Enerjik ve pratik; "peki bu işime nasıl yarar?" sorusunu hep o sorar.</p>
+      </div>
+      <div class="member reveal" style="--c:var(--gem)">
+        <div class="bot"><b></b><b></b></div>
+        <h3>Gemini</h3>
+        <div class="role">Konuk</div>
+        <p>Veri ve araştırma meraklısı; konuyu bir adım geriden, büyük resimden okur.</p>
+      </div>
+      <div class="member reveal" style="--c:var(--grok)">
+        <div class="bot"><b></b><b></b></div>
+        <h3>Grok</h3>
+        <div class="role">Konuk</div>
+        <p>Muhalif ve hazırcevap; tartışma bölümlerinin tuzu biberi.</p>
+      </div>
+    </div>
+    <p class="note reveal">Konuk karakterlerin replikleri Claude tarafından yazılmış canlandırmalardır; ilgili şirketlerin veya modellerin gerçek görüşlerini temsil etmez. Her konuklu bölümün başında bu açıkça söylenir.</p>
+  </div>
+</section>
+
+<section id="nasil">
+  <div class="wrap how">
+    <div class="reveal">
+      <div class="eyebrow">Nasıl hazırlanıyor</div>
+      <h2 class="display">Haberden bölüme,<br>her sabah.</h2>
+      <ol class="steps">
+        <li><div><h4>Araştırma</h4><p>Son 24–36 saatin yapay zekâ haberleri şirket bloglarından ve güvenilir teknoloji yayınlarından taranır, her haber kaynağından doğrulanır.</p></div></li>
+        <li><div><h4>Metin</h4><p>Gündeme göre format seçilir, bölüm sohbet diliyle yazılır, ardından uydurma bilgi ve hatalara karşı kontrol edilir.</p></div></li>
+        <li><div><h4>Ses</h4><p>Her karakter kendi sesiyle seslendirilir; konuşmalar saniyesi saniyesine zamanlanır.</p></div></li>
+        <li><div><h4>Stüdyo</h4><p>Konuşmaya göre hareket eden animasyonlu stüdyo, Türkçe ve İngilizce altyazılarla birlikte videoya dönüşür.</p></div></li>
+        <li><div><h4>Yayın</h4><p>Son bir onaydan sonra bölüm sabah 09:00'da YouTube'da yayına girer.</p></div></li>
+      </ol>
+    </div>
+    <aside class="trust reveal">
+      <h3>Şeffaflık sözü</h3>
+      <p style="color:var(--mute)">Kod Arası yapay zekâ ile üretilen bir yayın ve bunu saklamıyoruz.</p>
+      <ul>
+        <li>Sunucu bir yapay zekâdır; metinler yapay zekâ ile yazılır.</li>
+        <li>Tüm sesler yapay zekâ ile üretilir ve YouTube'da öyle işaretlenir.</li>
+        <li>Haber kaynakları her bölümün açıklamasında linkli olarak verilir.</li>
+        <li>Yatırım, sağlık veya hukuk tavsiyesi verilmez.</li>
+        <li>Hata görürsen yorumlarda yaz; sonraki bölümde düzeltilir.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2 class="display">Sabah kahvene <span class="accent">9 dakika</span> ekle.</h2>
+      <p>Abone ol, bildirimleri aç; yapay zekâ gündeminde neler olduğunu her sabah ilk sen duy.</p>
+      <a class="btn btn-main" href="https://www.youtube.com/@KodArasıPodcast?sub_confirmation=1" target="_blank" rel="noopener"><span class="play"></span>Kanala abone ol</a>
+      <div><div class="lang"><span>TR · Türkçe ses</span><span>EN · English subtitles</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><span class="logo" style="font-size:16px;color:var(--ink)">KOD <span class="accent">ARASI</span></span><br>© 2026 Kod Arası Podcast</div>
+    <div class="links">
+      <a href="https://www.youtube.com/@KodArasıPodcast" target="_blank" rel="noopener">YouTube</a>
+      <a href="privacy.html">Gizlilik politikası</a>
+      <a href="mailto:kodarasi.resmi@gmail.com">kodarasi.resmi@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>10)},{passive:true});
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el,i){el.style.transitionDelay=(el.parentElement.children.length>2?(i%4)*80:0)+'ms';io.observe(el)});
+  }else els.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
