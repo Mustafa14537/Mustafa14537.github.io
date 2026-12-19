@@ -140,6 +140,16 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+.fmt h3 small{display:block;font:500 12px/1.4 "DM Sans";letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.vh{font-family:"Archivo Black";font-size:18px;letter-spacing:.5px;margin:34px 0 16px;color:var(--mute)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.vgrid.shorts{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.vc{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .2s,border-color .2s}
+.vc:hover{transform:translateY(-3px);border-color:var(--dim)}
+.vc img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0b1020}
+.shorts .vc img{aspect-ratio:9/16}
+.vc div{padding:12px 14px 14px;font-size:14px;line-height:1.4}
+.vc small{display:block;color:var(--dim);font-size:12px;margin-top:6px}
 </style>
 </head>
 <body>
@@ -148,6 +158,7 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
   <div class="wrap">
     <a href="#" class="logo">KOD <span class="accent">ARASI</span></a>
     <div class="navlinks">
+      <a href="#videolar">Son videolar</a>
       <a href="#formatlar">Formatlar</a>
       <a href="#ekip">Stüdyo</a>
       <a href="#nasil">Nasıl hazırlanıyor</a>
@@ -158,49 +169,64 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
 
 <header class="hero">
   <div class="wrap">
-    <div class="onair"><i></i>HER SABAH YAYINDA</div>
-    <h1 class="display">Yapay zekâ gündemi,<br><span class="accent">kahve kıvamında.</span></h1>
-    <p class="lead">Kod Arası, yapay zekâ dünyasında her gün ne olduğunu sohbet havasında, terimleri sade bir dille açıklayarak anlatan Türkçe bir podcast. Yaklaşık 9 dakika, her sabah yeni bölüm.</p>
+    <div class="onair"><i></i>HER GÜN YENİ VİDEO</div>
+    <h1 class="display">Yapay zekâ,<br><span class="accent">kısa ve net.</span></h1>
+    <p class="lead">Kod Arası, yapay zekâyı sade bir Türkçeyle anlatan animasyonlu bir kanal. Haftada iki rehber, dört deney ya da kapışma videosu; her gün haber Short'ları. Büyük bir gelişme olduğunda da dakikalar içinde son dakika Short'u.</p>
     <div class="ctas">
       <a class="btn btn-main" href="https://www.youtube.com/@KodArasıPodcast" target="_blank" rel="noopener"><span class="play"></span>YouTube'da izle</a>
-      <a class="btn btn-ghost" href="#nasil">Nasıl hazırlanıyor?</a>
+      <a class="btn btn-ghost" href="#videolar">Son videolar</a>
     </div>
-    <div class="meta"><span><b>Her gün</b> 09:00</span><span><b>~9</b> dakika</span><span><b>TR</b> ses · <b>EN</b> altyazı</span></div>
+    <div class="meta"><span><b>Uzun video</b> 09:00</span><span><b>Her gün</b> 3–4 Short</span><span><b>TR</b> ses · <b>EN</b> altyazı</span></div>
 
     <div class="stage reveal">
-      <img src="img/studyo.webp" width="1440" height="690" alt="Kod Arası stüdyosu: masada mikrofonlu üç robot karakter">
-      <span class="tag">Stüdyodan bir kare</span>
+      <img src="img/kare.webp" width="1920" height="1080" alt="Kod Arası animasyonlu videosundan bir kare: robot sunucu ve 266 net yazan grafik">
+      <span class="tag">Videodan bir kare · Yapay zekâ YKS'de kaç net yaptı?</span>
     </div>
   </div>
 </header>
+
+<section id="videolar" style="padding-top:60px">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Son videolar</div>
+      <h2 class="display">Kanalda bu hafta.</h2>
+      <p class="sub">Bu liste kanaldan otomatik güncellenir.</p>
+    </div>
+    <h3 class="vh">Uzun videolar</h3>
+    <div class="vgrid" id="uzun"></div>
+    <h3 class="vh">Shorts</h3>
+    <div class="vgrid shorts" id="kisa"></div>
+    <p id="vbos" class="sub" style="display:none">Videolar yüklenemedi. <a class="accent" href="https://www.youtube.com/@KodArasıPodcast/videos" target="_blank" rel="noopener">Kanalda izle →</a></p>
+  </div>
+</section>
 
 <section id="formatlar">
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow">Formatlar</div>
-      <h2 class="display">Her gün aynı masa,<br>farklı bir sohbet.</h2>
-      <p class="sub">Gündemin yoğunluğuna göre bölümün formatı değişir. Sıkılmazsın, kaçırmazsın.</p>
+      <h2 class="display">Haftanın programı.</h2>
+      <p class="sub">Her gün farklı bir tür. Uzun videolar sabah 09:00'da, Short'lar gün içinde yayında.</p>
     </div>
     <div class="formats">
       <div class="fmt reveal">
-        <div class="ic" style="background:rgba(255,155,106,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff9b6a" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-        <h3>Haber Turu</h3>
-        <p>Günün en önemli 3–4 yapay zekâ haberi; ne oldu, neden önemli, sana ne değiştiriyor.</p>
+        <div class="ic" style="background:rgba(255,155,106,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff9b6a" stroke-width="2" stroke-linecap="round"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 9h6M9 13h4"/></svg></div>
+        <h3>Rehber <small>Salı · Cuma</small></h3>
+        <p>Herkesin aradığı soruların adım adım cevabı: hangi yapay zekâ aracı ne işe yarar, nasıl kullanılır, ücretsiz mi?</p>
       </div>
       <div class="fmt reveal">
-        <div class="ic" style="background:rgba(63,224,192,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3fe0c0" stroke-width="2" stroke-linecap="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
-        <h3>Konuklu Röportaj</h3>
-        <p>Stüdyoya bir "konuk" gelir; tek bir konuyu soru-cevap şeklinde derinlemesine konuşuruz.</p>
+        <div class="ic" style="background:rgba(63,224,192,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3fe0c0" stroke-width="2" stroke-linecap="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></div>
+        <h3>Deney <small>Pzt · Çar · Per · Cmt</small></h3>
+        <p>"Yapay zekâya şunu yaptırdık." Kaynağı belli gerçek testler ya da Claude'un kendi çözdüğü sorular; uydurma deney yok.</p>
       </div>
       <div class="fmt reveal">
         <div class="ic" style="background:rgba(142,162,255,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8ea2ff" stroke-width="2" stroke-linecap="round"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg></div>
-        <h3>Tartışma</h3>
-        <p>İki konuk, iki farklı bakış. Açık kaynak mı kapalı model mi? Kararı sen verirsin.</p>
+        <h3>Kapışma <small>Deneyle dönüşümlü</small></h3>
+        <p>ChatGPT mi Gemini mi? Gündelik işlerde tur tur karşılaştırma; sonuçlar resmî bilgilere ve yayımlanmış testlere dayanır.</p>
       </div>
       <div class="fmt reveal">
-        <div class="ic" style="background:rgba(231,233,240,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e7e9f0" stroke-width="2" stroke-linecap="round"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 9h6M9 13h4"/></svg></div>
-        <h3>Sözlük</h3>
-        <p>Herkesin konuştuğu ama kimsenin açıklamadığı tek bir kavram, baştan sona, örneklerle.</p>
+        <div class="ic" style="background:rgba(255,77,94,.14)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff4d5e" stroke-width="2" stroke-linecap="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>Shorts &amp; Son dakika <small>Her gün</small></h3>
+        <p>Günün yapay zekâ haberleri 30–45 saniyede. Büyük bir duyuru gelirse gece gündüz demeden dakikalar içinde son dakika Short'u.</p>
       </div>
     </div>
   </div>
@@ -247,13 +273,13 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
   <div class="wrap how">
     <div class="reveal">
       <div class="eyebrow">Nasıl hazırlanıyor</div>
-      <h2 class="display">Haberden bölüme,<br>her sabah.</h2>
+      <h2 class="display">Haberden videoya,<br>her gün.</h2>
       <ol class="steps">
-        <li><div><h4>Araştırma</h4><p>Son 24–36 saatin yapay zekâ haberleri şirket bloglarından ve güvenilir teknoloji yayınlarından taranır, her haber kaynağından doğrulanır.</p></div></li>
-        <li><div><h4>Metin</h4><p>Gündeme göre format seçilir, bölüm sohbet diliyle yazılır, ardından uydurma bilgi ve hatalara karşı kontrol edilir.</p></div></li>
+        <li><div><h4>Araştırma</h4><p>Yapay zekâ haberleri şirket bloglarından ve güvenilir teknoloji yayınlarından saat başı taranır, her haber kaynağından doğrulanır.</p></div></li>
+        <li><div><h4>Metin</h4><p>Günün programına göre rehber, deney ya da kapışma yazılır; ardından uydurma bilgi ve hatalara karşı kontrol edilir.</p></div></li>
         <li><div><h4>Ses</h4><p>Her karakter kendi sesiyle seslendirilir; konuşmalar saniyesi saniyesine zamanlanır.</p></div></li>
-        <li><div><h4>Stüdyo</h4><p>Konuşmaya göre hareket eden animasyonlu stüdyo, Türkçe ve İngilizce altyazılarla birlikte videoya dönüşür.</p></div></li>
-        <li><div><h4>Yayın</h4><p>Son bir onaydan sonra bölüm sabah 09:00'da YouTube'da yayına girer.</p></div></li>
+        <li><div><h4>Stüdyo</h4><p>Söylenen her cümleye eşlik eden animasyonlar, grafikler ve altyazılarla video otomatik hazırlanır.</p></div></li>
+        <li><div><h4>Yayın</h4><p>Uzun video sabah 09:00'da, Short'lar gün içinde yayına girer; büyük haberler anında.</p></div></li>
       </ol>
     </div>
     <aside class="trust reveal">
@@ -262,9 +288,9 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
       <ul>
         <li>Sunucu bir yapay zekâdır; metinler yapay zekâ ile yazılır.</li>
         <li>Tüm sesler yapay zekâ ile üretilir ve YouTube'da öyle işaretlenir.</li>
-        <li>Haber kaynakları her bölümün açıklamasında linkli olarak verilir.</li>
+        <li>Haber kaynakları her videonun açıklamasında linkli olarak verilir.</li>
         <li>Yatırım, sağlık veya hukuk tavsiyesi verilmez.</li>
-        <li>Hata görürsen yorumlarda yaz; sonraki bölümde düzeltilir.</li>
+        <li>Hata görürsen yorumlarda yaz; sonraki videoda düzeltilir.</li>
       </ul>
     </aside>
   </div>
@@ -273,8 +299,8 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
 <section style="padding-top:0">
   <div class="wrap">
     <div class="cta reveal">
-      <h2 class="display">Sabah kahvene <span class="accent">9 dakika</span> ekle.</h2>
-      <p>Abone ol, bildirimleri aç; yapay zekâ gündeminde neler olduğunu her sabah ilk sen duy.</p>
+      <h2 class="display">Yapay zekâda <span class="accent">geride kalma.</span></h2>
+      <p>Abone ol, bildirimleri aç; yeni bir şey çıktığında ilk sen duy.</p>
       <a class="btn btn-main" href="https://www.youtube.com/@KodArasıPodcast?sub_confirmation=1" target="_blank" rel="noopener"><span class="play"></span>Kanala abone ol</a>
       <div><div class="lang"><span>TR · Türkçe ses</span><span>EN · English subtitles</span></div></div>
     </div>
@@ -293,6 +319,14 @@ footer .links{display:flex;gap:22px;flex-wrap:wrap}
 </footer>
 
 <script>
+(function(){
+  function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+  function kart(v){var d=new Date(v.tarih);return '<a class="vc" href="'+v.link+'" target="_blank" rel="noopener"><img loading="lazy" src="'+v.kapak+'" alt=""><div>'+esc(v.baslik)+'<small>'+d.toLocaleDateString('tr-TR',{day:'numeric',month:'long'})+'</small></div></a>'}
+  fetch('videos.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+    var u=j.videolar.filter(function(v){return !v.short}).slice(0,6),k=j.videolar.filter(function(v){return v.short}).slice(0,8);
+    document.getElementById('uzun').innerHTML=u.map(kart).join('');document.getElementById('kisa').innerHTML=k.map(kart).join('');
+  }).catch(function(){document.getElementById('vbos').style.display='block'});
+})();
 (function(){
   var nav=document.getElementById('nav');
   addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>10)},{passive:true});
