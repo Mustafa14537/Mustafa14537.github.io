@@ -2,6 +2,22 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "UqKcIlMNrpM",
+   "baslik": "Yapay zekâ çağrı merkezi: 3.000 kişilik ekip 900'e indi",
+   "tarih": "2026-12-20T17:30:16+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/UqKcIlMNrpM",
+   "kapak": "https://i.ytimg.com/vi/UqKcIlMNrpM/hqdefault.jpg"
+  },
+  {
+   "id": "_qBvomQr2lw",
+   "baslik": "Atlas insansı robot fabrikada: neden yarı hızda kaldı?",
+   "tarih": "2026-12-20T14:30:38+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/_qBvomQr2lw",
+   "kapak": "https://i.ytimg.com/vi/_qBvomQr2lw/hqdefault.jpg"
+  },
+  {
    "id": "5Ssp1-l91b0",
    "baslik": "Instagram görüntülenme parası: Türkiye'de var mı?",
    "tarih": "2026-12-20T10:30:12+00:00",
@@ -104,22 +120,6 @@
    "short": false,
    "link": "https://www.youtube.com/watch?v=eIRMHFfI7Vc",
    "kapak": "https://i.ytimg.com/vi/eIRMHFfI7Vc/hqdefault.jpg"
-  },
-  {
-   "id": "dFETMPiPDsc",
-   "baslik": "Mistral 5 çıktı: Çin'in açık modellerini yakaladı mı?",
-   "tarih": "2026-12-17T19:20:37+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/dFETMPiPDsc",
-   "kapak": "https://i.ytimg.com/vi/dFETMPiPDsc/hqdefault.jpg"
-  },
-  {
-   "id": "XfBlJQsWCcg",
-   "baslik": "Gemini Live mı GPT mi: hangisi daha doğal konuşuyor?",
-   "tarih": "2026-12-17T17:30:32+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/XfBlJQsWCcg",
-   "kapak": "https://i.ytimg.com/vi/XfBlJQsWCcg/hqdefault.jpg"
   }
  ]
 }
