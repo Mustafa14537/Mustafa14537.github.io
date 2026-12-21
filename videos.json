@@ -2,6 +2,22 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "L-LmFLP6G5w",
+   "baslik": "Türkçe Siri mi Gemini mi? Telefondaki yapay zekâ asistanı kapışması",
+   "tarih": "2026-12-21T06:00:28+00:00",
+   "short": false,
+   "link": "https://www.youtube.com/watch?v=L-LmFLP6G5w",
+   "kapak": "https://i.ytimg.com/vi/L-LmFLP6G5w/hqdefault.jpg"
+  },
+  {
+   "id": "xECnp4AkPz8",
+   "baslik": "OpenAI ajanları işi bırakıp şiir yazdı: ne oldu?",
+   "tarih": "2026-12-21T02:15:24+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/xECnp4AkPz8",
+   "kapak": "https://i.ytimg.com/vi/xECnp4AkPz8/hqdefault.jpg"
+  },
+  {
    "id": "UqKcIlMNrpM",
    "baslik": "Yapay zekâ çağrı merkezi: 3.000 kişilik ekip 900'e indi",
    "tarih": "2026-12-20T17:30:16+00:00",
@@ -104,22 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/Xy-e_yKxXi4",
    "kapak": "https://i.ytimg.com/vi/Xy-e_yKxXi4/hqdefault.jpg"
-  },
-  {
-   "id": "PCltRf1Kyyc",
-   "baslik": "TikTok AB cezası: sonsuz kaydırma Avrupa'da bitiyor mu?",
-   "tarih": "2026-12-18T09:30:29+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/PCltRf1Kyyc",
-   "kapak": "https://i.ytimg.com/vi/PCltRf1Kyyc/hqdefault.jpg"
-  },
-  {
-   "id": "eIRMHFfI7Vc",
-   "baslik": "TikTok'a 1,9 milyar euro ceza: sonsuz kaydırma bitiyor mu?",
-   "tarih": "2026-12-18T06:00:30+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=eIRMHFfI7Vc",
-   "kapak": "https://i.ytimg.com/vi/eIRMHFfI7Vc/hqdefault.jpg"
   }
  ]
 }
