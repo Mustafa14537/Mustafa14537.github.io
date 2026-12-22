@@ -2,6 +2,14 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "ROZE5ApmPa4",
+   "baslik": "Claude 5.6 çıktı: yeni model artık bedava!",
+   "tarih": "2026-12-21T20:15:54+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/ROZE5ApmPa4",
+   "kapak": "https://i.ytimg.com/vi/ROZE5ApmPa4/hqdefault.jpg"
+  },
+  {
    "id": "Z28D87c4hMU",
    "baslik": "OpenAI GPT-Ada çıktı: ama herkese kapalı",
    "tarih": "2026-12-21T18:16:11+00:00",
@@ -112,14 +120,6 @@
    "short": false,
    "link": "https://www.youtube.com/watch?v=v0wzCDeQiBc",
    "kapak": "https://i.ytimg.com/vi/v0wzCDeQiBc/hqdefault.jpg"
-  },
-  {
-   "id": "HGiau-oYaR0",
-   "baslik": "Muse Glimmer 1.5 çıktı: internetsiz yapay zekâ bedava",
-   "tarih": "2026-12-18T23:14:59+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/HGiau-oYaR0",
-   "kapak": "https://i.ytimg.com/vi/HGiau-oYaR0/hqdefault.jpg"
   }
  ]
 }
