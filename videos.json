@@ -2,6 +2,14 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "tg31yULEXgY",
+   "baslik": "IMEI 31 Aralık'ta kapanıyor mu? Yedek telefonun gerçeği",
+   "tarih": "2026-12-22T07:30:01+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/tg31yULEXgY",
+   "kapak": "https://i.ytimg.com/vi/tg31yULEXgY/hqdefault.jpg"
+  },
+  {
    "id": "ROZE5ApmPa4",
    "baslik": "Claude 5.6 çıktı: yeni model artık bedava!",
    "tarih": "2026-12-21T20:15:54+00:00",
@@ -112,14 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/WMXGYzSNZTk",
    "kapak": "https://i.ytimg.com/vi/WMXGYzSNZTk/hqdefault.jpg"
-  },
-  {
-   "id": "v0wzCDeQiBc",
-   "baslik": "Yapay zekâ YKS'de kaç net yaptı? 124'ten 266 nete 3 yıllık deney",
-   "tarih": "2026-12-19T06:00:32+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=v0wzCDeQiBc",
-   "kapak": "https://i.ytimg.com/vi/v0wzCDeQiBc/hqdefault.jpg"
   }
  ]
 }
