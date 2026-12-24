@@ -2,6 +2,30 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "KtkpIrDU0ek",
+   "baslik": "OpenAI EIM-1: şiir yazan yapay zekâda insan parmağı",
+   "tarih": "2026-12-24T11:15:14+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/KtkpIrDU0ek",
+   "kapak": "https://i.ytimg.com/vi/KtkpIrDU0ek/hqdefault.jpg"
+  },
+  {
+   "id": "lSi-u-uGt6o",
+   "baslik": "ChatGPT, Gemini, Claude: ziyaret artışının %86'sı üç markada",
+   "tarih": "2026-12-24T10:30:03+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/lSi-u-uGt6o",
+   "kapak": "https://i.ytimg.com/vi/lSi-u-uGt6o/hqdefault.jpg"
+  },
+  {
+   "id": "dwBN6-kd5fE",
+   "baslik": "Ortaokulda yapay zekâ: 5,2 milyon öğrenci ne öğrenecek?",
+   "tarih": "2026-12-24T07:30:08+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/dwBN6-kd5fE",
+   "kapak": "https://i.ytimg.com/vi/dwBN6-kd5fE/hqdefault.jpg"
+  },
+  {
    "id": "UkeAVaEAxX0",
    "baslik": "Samsung yapay zekâ cihazı: 4 Ocak'ta ne tanıtacak?",
    "tarih": "2026-12-23T17:30:18+00:00",
@@ -96,30 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/BKHa9mtFFpk",
    "kapak": "https://i.ytimg.com/vi/BKHa9mtFFpk/hqdefault.jpg"
-  },
-  {
-   "id": "4vPENg3Vl4g",
-   "baslik": "Tümünü reddet çerez butonu işe yarıyor mu? Yüzde 42 hayır",
-   "tarih": "2026-12-21T13:30:05+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/4vPENg3Vl4g",
-   "kapak": "https://i.ytimg.com/vi/4vPENg3Vl4g/hqdefault.jpg"
-  },
-  {
-   "id": "FN-2TJtqIyo",
-   "baslik": "Türkçe Siri AI geldi: bedava ama günlük kotalı",
-   "tarih": "2026-12-21T09:30:31+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/FN-2TJtqIyo",
-   "kapak": "https://i.ytimg.com/vi/FN-2TJtqIyo/hqdefault.jpg"
-  },
-  {
-   "id": "L-LmFLP6G5w",
-   "baslik": "Türkçe Siri mi Gemini mi? Telefondaki yapay zekâ asistanı kapışması",
-   "tarih": "2026-12-21T06:00:28+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=L-LmFLP6G5w",
-   "kapak": "https://i.ytimg.com/vi/L-LmFLP6G5w/hqdefault.jpg"
   }
  ]
 }
