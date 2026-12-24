@@ -2,6 +2,30 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "CcRDCeeqaVY",
+   "baslik": "Claude limitleri iki kat: 3 Ocak'a kadar kimlere geçerli?",
+   "tarih": "2026-12-24T17:30:34+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/CcRDCeeqaVY",
+   "kapak": "https://i.ytimg.com/vi/CcRDCeeqaVY/hqdefault.jpg"
+  },
+  {
+   "id": "iDaUT7WGNn8",
+   "baslik": "Gemini eğitim ayarı nasıl kapatılır? Geçmiş silinmeden",
+   "tarih": "2026-12-24T14:30:18+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/iDaUT7WGNn8",
+   "kapak": "https://i.ytimg.com/vi/iDaUT7WGNn8/hqdefault.jpg"
+  },
+  {
+   "id": "_m-ELTy7DfU",
+   "baslik": "Meta gözlüğü yasaklandı: Hollanda'da satış durdu",
+   "tarih": "2026-12-24T13:15:23+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/_m-ELTy7DfU",
+   "kapak": "https://i.ytimg.com/vi/_m-ELTy7DfU/hqdefault.jpg"
+  },
+  {
    "id": "KtkpIrDU0ek",
    "baslik": "OpenAI EIM-1: şiir yazan yapay zekâda insan parmağı",
    "tarih": "2026-12-24T11:15:14+00:00",
@@ -96,30 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/tg31yULEXgY",
    "kapak": "https://i.ytimg.com/vi/tg31yULEXgY/hqdefault.jpg"
-  },
-  {
-   "id": "ROZE5ApmPa4",
-   "baslik": "Claude 5.6 çıktı: yeni model artık bedava!",
-   "tarih": "2026-12-21T20:15:54+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/ROZE5ApmPa4",
-   "kapak": "https://i.ytimg.com/vi/ROZE5ApmPa4/hqdefault.jpg"
-  },
-  {
-   "id": "Z28D87c4hMU",
-   "baslik": "OpenAI GPT-Ada çıktı: ama herkese kapalı",
-   "tarih": "2026-12-21T18:16:11+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/Z28D87c4hMU",
-   "kapak": "https://i.ytimg.com/vi/Z28D87c4hMU/hqdefault.jpg"
-  },
-  {
-   "id": "BKHa9mtFFpk",
-   "baslik": "Siber saldırı ve yapay zekâ: neden 'evde nakit tut' deniyor?",
-   "tarih": "2026-12-21T17:30:04+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/BKHa9mtFFpk",
-   "kapak": "https://i.ytimg.com/vi/BKHa9mtFFpk/hqdefault.jpg"
   }
  ]
 }
