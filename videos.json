@@ -2,27 +2,35 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "coZDwrYM4FE",
+   "baslik": "Yapay zekâ fotoğrafı nasıl anlaşılır? Gemini ile 3 adım",
+   "tarih": "2026-12-25T17:30:05+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/coZDwrYM4FE",
+   "kapak": "https://i.ytimg.com/vi/coZDwrYM4FE/hqdefault.jpg"
+  },
+  {
    "id": "03fYGRNRvYE",
    "baslik": "ChatGPT, Gemini, Claude: Noel Baba gerçek mi sorusu",
    "tarih": "2026-12-25T13:30:19+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=03fYGRNRvYE",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/03fYGRNRvYE",
    "kapak": "https://i.ytimg.com/vi/03fYGRNRvYE/hqdefault.jpg"
   },
   {
    "id": "Hxv1CsMsIpw",
    "baslik": "Ekşi Sözlük hacklendi: e-postan sızmış olabilir",
    "tarih": "2026-12-25T10:15:34+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=Hxv1CsMsIpw",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/Hxv1CsMsIpw",
    "kapak": "https://i.ytimg.com/vi/Hxv1CsMsIpw/hqdefault.jpg"
   },
   {
    "id": "9QzHu0e_jTg",
    "baslik": "6 hat sınırı: fazla hatlar bugün kapanıyor mu?",
    "tarih": "2026-12-25T09:30:15+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=9QzHu0e_jTg",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/9QzHu0e_jTg",
    "kapak": "https://i.ytimg.com/vi/9QzHu0e_jTg/hqdefault.jpg"
   },
   {
@@ -37,89 +45,81 @@
    "id": "CcRDCeeqaVY",
    "baslik": "Claude limitleri iki kat: 3 Ocak'a kadar kimlere geçerli?",
    "tarih": "2026-12-24T17:30:34+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=CcRDCeeqaVY",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/CcRDCeeqaVY",
    "kapak": "https://i.ytimg.com/vi/CcRDCeeqaVY/hqdefault.jpg"
   },
   {
    "id": "iDaUT7WGNn8",
    "baslik": "Gemini eğitim ayarı nasıl kapatılır? Geçmiş silinmeden",
    "tarih": "2026-12-24T14:30:18+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=iDaUT7WGNn8",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/iDaUT7WGNn8",
    "kapak": "https://i.ytimg.com/vi/iDaUT7WGNn8/hqdefault.jpg"
   },
   {
    "id": "_m-ELTy7DfU",
    "baslik": "Meta gözlüğü yasaklandı: Hollanda'da satış durdu",
    "tarih": "2026-12-24T13:15:23+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=_m-ELTy7DfU",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/_m-ELTy7DfU",
    "kapak": "https://i.ytimg.com/vi/_m-ELTy7DfU/hqdefault.jpg"
   },
   {
    "id": "KtkpIrDU0ek",
    "baslik": "OpenAI EIM-1: şiir yazan yapay zekâda insan parmağı",
    "tarih": "2026-12-24T11:15:14+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=KtkpIrDU0ek",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/KtkpIrDU0ek",
    "kapak": "https://i.ytimg.com/vi/KtkpIrDU0ek/hqdefault.jpg"
   },
   {
    "id": "lSi-u-uGt6o",
    "baslik": "ChatGPT, Gemini, Claude: ziyaret artışının %86'sı üç markada",
    "tarih": "2026-12-24T10:30:03+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=lSi-u-uGt6o",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/lSi-u-uGt6o",
    "kapak": "https://i.ytimg.com/vi/lSi-u-uGt6o/hqdefault.jpg"
   },
   {
    "id": "dwBN6-kd5fE",
    "baslik": "Ortaokulda yapay zekâ: 5,2 milyon öğrenci ne öğrenecek?",
    "tarih": "2026-12-24T07:30:08+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=dwBN6-kd5fE",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/dwBN6-kd5fE",
    "kapak": "https://i.ytimg.com/vi/dwBN6-kd5fE/hqdefault.jpg"
   },
   {
    "id": "UkeAVaEAxX0",
    "baslik": "Samsung yapay zekâ cihazı: 4 Ocak'ta ne tanıtacak?",
    "tarih": "2026-12-23T17:30:18+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=UkeAVaEAxX0",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/UkeAVaEAxX0",
    "kapak": "https://i.ytimg.com/vi/UkeAVaEAxX0/hqdefault.jpg"
   },
   {
    "id": "D6IjVUftMJo",
    "baslik": "Claude matematiği reddediyor: Opus 5.6'ya ne oldu?",
    "tarih": "2026-12-23T16:17:04+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=D6IjVUftMJo",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/D6IjVUftMJo",
    "kapak": "https://i.ytimg.com/vi/D6IjVUftMJo/hqdefault.jpg"
   },
   {
    "id": "u0Gl108S9s8",
    "baslik": "Meta korsan kitap paylaştı mı? 82 TB'lık dava iddiası",
    "tarih": "2026-12-23T14:30:11+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=u0Gl108S9s8",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/u0Gl108S9s8",
    "kapak": "https://i.ytimg.com/vi/u0Gl108S9s8/hqdefault.jpg"
   },
   {
    "id": "Vlur2MbiUIs",
    "baslik": "TikTok 2026 Recap açıldı: yıl özeti nasıl yapılır?",
    "tarih": "2026-12-23T10:30:18+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=Vlur2MbiUIs",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/Vlur2MbiUIs",
    "kapak": "https://i.ytimg.com/vi/Vlur2MbiUIs/hqdefault.jpg"
-  },
-  {
-   "id": "lnYrxJo8OTs",
-   "baslik": "Türkçe yapay zekâ modeli açık kaynak geliyor: kimin için?",
-   "tarih": "2026-12-23T07:30:19+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=lnYrxJo8OTs",
-   "kapak": "https://i.ytimg.com/vi/lnYrxJo8OTs/hqdefault.jpg"
   }
  ]
 }
