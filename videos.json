@@ -2,6 +2,22 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "kkMPDxIV3VU",
+   "baslik": "Üniversite ve yapay zekâ: 18 yaş nüfusu %34 düşüyor",
+   "tarih": "2026-12-26T17:30:15+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/kkMPDxIV3VU",
+   "kapak": "https://i.ytimg.com/vi/kkMPDxIV3VU/hqdefault.jpg"
+  },
+  {
+   "id": "JTvbmQSKHxM",
+   "baslik": "Gemini mesajlarını arıyor: Türkiye'de var mı?",
+   "tarih": "2026-12-26T14:30:28+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/JTvbmQSKHxM",
+   "kapak": "https://i.ytimg.com/vi/JTvbmQSKHxM/hqdefault.jpg"
+  },
+  {
    "id": "jwdGflNEbdM",
    "baslik": "WhatsApp zamanlanmış mesaj nasıl gönderilir? Yılbaşı için",
    "tarih": "2026-12-26T10:30:31+00:00",
@@ -104,22 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/dwBN6-kd5fE",
    "kapak": "https://i.ytimg.com/vi/dwBN6-kd5fE/hqdefault.jpg"
-  },
-  {
-   "id": "UkeAVaEAxX0",
-   "baslik": "Samsung yapay zekâ cihazı: 4 Ocak'ta ne tanıtacak?",
-   "tarih": "2026-12-23T17:30:18+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/UkeAVaEAxX0",
-   "kapak": "https://i.ytimg.com/vi/UkeAVaEAxX0/hqdefault.jpg"
-  },
-  {
-   "id": "D6IjVUftMJo",
-   "baslik": "Claude matematiği reddediyor: Opus 5.6'ya ne oldu?",
-   "tarih": "2026-12-23T16:17:04+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/D6IjVUftMJo",
-   "kapak": "https://i.ytimg.com/vi/D6IjVUftMJo/hqdefault.jpg"
   }
  ]
 }
