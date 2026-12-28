@@ -2,6 +2,30 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "02bB-hRCM5I",
+   "baslik": "YouTube Recap 2026 nasıl bakılır? 31 Aralık'ta siliniyor",
+   "tarih": "2026-12-28T10:30:35+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/02bB-hRCM5I",
+   "kapak": "https://i.ytimg.com/vi/02bB-hRCM5I/hqdefault.jpg"
+  },
+  {
+   "id": "nYMU-HWsfg8",
+   "baslik": "IMEI kayıt ücreti 2027: 69.358 TL'ye çıkıyor mu?",
+   "tarih": "2026-12-28T07:30:33+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/nYMU-HWsfg8",
+   "kapak": "https://i.ytimg.com/vi/nYMU-HWsfg8/hqdefault.jpg"
+  },
+  {
+   "id": "Be8AdL4d5L0",
+   "baslik": "Claude'da gizli modül: Bilgisayarını tarıyor muydu?",
+   "tarih": "2026-12-28T05:15:11+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/Be8AdL4d5L0",
+   "kapak": "https://i.ytimg.com/vi/Be8AdL4d5L0/hqdefault.jpg"
+  },
+  {
    "id": "qDpxtgDdMYs",
    "baslik": "WhatsApp kuantum sonrası şifreleme: senden ne gerekiyor?",
    "tarih": "2026-12-27T17:30:36+00:00",
@@ -96,30 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/9QzHu0e_jTg",
    "kapak": "https://i.ytimg.com/vi/9QzHu0e_jTg/hqdefault.jpg"
-  },
-  {
-   "id": "hazUZJtiv90",
-   "baslik": "Yapay zekâ yalan söyler mi? Kendimi 5 tuzak soruyla test ettim",
-   "tarih": "2026-12-25T06:00:24+00:00",
-   "short": false,
-   "link": "https://www.youtube.com/watch?v=hazUZJtiv90",
-   "kapak": "https://i.ytimg.com/vi/hazUZJtiv90/hqdefault.jpg"
-  },
-  {
-   "id": "CcRDCeeqaVY",
-   "baslik": "Claude limitleri iki kat: 3 Ocak'a kadar kimlere geçerli?",
-   "tarih": "2026-12-24T17:30:34+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/CcRDCeeqaVY",
-   "kapak": "https://i.ytimg.com/vi/CcRDCeeqaVY/hqdefault.jpg"
-  },
-  {
-   "id": "iDaUT7WGNn8",
-   "baslik": "Gemini eğitim ayarı nasıl kapatılır? Geçmiş silinmeden",
-   "tarih": "2026-12-24T14:30:18+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/iDaUT7WGNn8",
-   "kapak": "https://i.ytimg.com/vi/iDaUT7WGNn8/hqdefault.jpg"
   }
  ]
 }
