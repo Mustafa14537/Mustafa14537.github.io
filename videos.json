@@ -2,6 +2,22 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "gbYe3GVSqdg",
+   "baslik": "Claude veriyi habersiz mi sildi? Stanford iddiası",
+   "tarih": "2026-12-28T17:30:17+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/gbYe3GVSqdg",
+   "kapak": "https://i.ytimg.com/vi/gbYe3GVSqdg/hqdefault.jpg"
+  },
+  {
+   "id": "Z7GrzNQUQhI",
+   "baslik": "Yapay zekâyla yazılan mesaj anlaşılır mı? 1.300 kişilik test",
+   "tarih": "2026-12-28T14:30:19+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/Z7GrzNQUQhI",
+   "kapak": "https://i.ytimg.com/vi/Z7GrzNQUQhI/hqdefault.jpg"
+  },
+  {
    "id": "02bB-hRCM5I",
    "baslik": "YouTube Recap 2026 nasıl bakılır? 31 Aralık'ta siliniyor",
    "tarih": "2026-12-28T10:30:35+00:00",
@@ -104,22 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/03fYGRNRvYE",
    "kapak": "https://i.ytimg.com/vi/03fYGRNRvYE/hqdefault.jpg"
-  },
-  {
-   "id": "Hxv1CsMsIpw",
-   "baslik": "Ekşi Sözlük hacklendi: e-postan sızmış olabilir",
-   "tarih": "2026-12-25T10:15:34+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/Hxv1CsMsIpw",
-   "kapak": "https://i.ytimg.com/vi/Hxv1CsMsIpw/hqdefault.jpg"
-  },
-  {
-   "id": "9QzHu0e_jTg",
-   "baslik": "6 hat sınırı: fazla hatlar bugün kapanıyor mu?",
-   "tarih": "2026-12-25T09:30:15+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/9QzHu0e_jTg",
-   "kapak": "https://i.ytimg.com/vi/9QzHu0e_jTg/hqdefault.jpg"
   }
  ]
 }
