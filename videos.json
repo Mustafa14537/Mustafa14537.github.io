@@ -2,6 +2,14 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "7_oXy0QErls",
+   "baslik": "Yılbaşı mesajı yapay zekâyla nasıl yazılır? 3 adım",
+   "tarih": "2026-12-31T17:30:04+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/7_oXy0QErls",
+   "kapak": "https://i.ytimg.com/vi/7_oXy0QErls/hqdefault.jpg"
+  },
+  {
    "id": "YA9coe8MKgQ",
    "baslik": "Grok Claude'dan kopya mı çekti? 1 yıllık iddia",
    "tarih": "2026-12-31T14:30:15+00:00",
@@ -112,14 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/-4GPdIOay8g",
    "kapak": "https://i.ytimg.com/vi/-4GPdIOay8g/hqdefault.jpg"
-  },
-  {
-   "id": "MwvnkcEoGgs",
-   "baslik": "Claude gizli testi kapattı: Veriler siliniyor",
-   "tarih": "2026-12-29T03:15:11+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/MwvnkcEoGgs",
-   "kapak": "https://i.ytimg.com/vi/MwvnkcEoGgs/hqdefault.jpg"
   }
  ]
 }
