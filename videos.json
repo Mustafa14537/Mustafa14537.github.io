@@ -2,6 +2,22 @@
  "guncelleme": "",
  "videolar": [
   {
+   "id": "q3PdHkMuZ34",
+   "baslik": "Netflix ucuzlayacak mı? Dijital vergi yüzde 2,5'e indi",
+   "tarih": "2027-01-01T09:30:24+00:00",
+   "short": true,
+   "link": "https://www.youtube.com/shorts/q3PdHkMuZ34",
+   "kapak": "https://i.ytimg.com/vi/q3PdHkMuZ34/hqdefault.jpg"
+  },
+  {
+   "id": "mxzTcqewbrY",
+   "baslik": "ChatGPT nasıl kullanılır? Doğru soru sormanın 7 yolu",
+   "tarih": "2027-01-01T06:00:23+00:00",
+   "short": false,
+   "link": "https://www.youtube.com/watch?v=mxzTcqewbrY",
+   "kapak": "https://i.ytimg.com/vi/mxzTcqewbrY/hqdefault.jpg"
+  },
+  {
    "id": "7_oXy0QErls",
    "baslik": "Yılbaşı mesajı yapay zekâyla nasıl yazılır? 3 adım",
    "tarih": "2026-12-31T17:30:04+00:00",
@@ -104,22 +120,6 @@
    "short": true,
    "link": "https://www.youtube.com/shorts/1FkGbFLVEgU",
    "kapak": "https://i.ytimg.com/vi/1FkGbFLVEgU/hqdefault.jpg"
-  },
-  {
-   "id": "S4aA2tBa6pY",
-   "baslik": "ChatGPT çıkartma nasıl yapılır? WhatsApp'a yılbaşı paketi",
-   "tarih": "2026-12-29T10:30:36+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/S4aA2tBa6pY",
-   "kapak": "https://i.ytimg.com/vi/S4aA2tBa6pY/hqdefault.jpg"
-  },
-  {
-   "id": "-4GPdIOay8g",
-   "baslik": "Amazon Prime zammı: 8 Ocak'ta faturana mı yansıyor?",
-   "tarih": "2026-12-29T07:30:10+00:00",
-   "short": true,
-   "link": "https://www.youtube.com/shorts/-4GPdIOay8g",
-   "kapak": "https://i.ytimg.com/vi/-4GPdIOay8g/hqdefault.jpg"
   }
  ]
 }
